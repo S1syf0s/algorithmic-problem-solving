@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+
+#sudo mv ~/.local/bin/cppinit
+#chmod +x ~/.local/bin/cppinit
+
+name = input("File name: ")
+
+nl = "\n"
+nl2 = "\n\n"
+t = "    "
+
+with open(name, "w", encoding="utf-8") as f:
+
+    f.write(f"#include <bits/stdc++.h>{nl2}")
+    f.write(f"using namespace std;{nl}")
+    f.write(f"typedef long long ll;{nl2}")
+    
+    f.write(f"int main() {{ {nl2}")
+    f.write(f"{t}ios::sync_with_stdio(0);{nl}")
+    f.write(f"{t}cin.tie(0);")
+    f.write(f"{nl2}")
+    f.write(f"{nl2}")
+
+    f.write(f"{t}return 0;{nl}")
+    f.write(f"}}")
+
+
+
